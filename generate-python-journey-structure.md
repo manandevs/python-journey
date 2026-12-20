@@ -40,7 +40,7 @@ python-journey/
 │   │   └── decorators.py              ✔
 │   │
 │   ├── 04-data-structures/
-│   │   ├── lists.py
+│   │   ├── lists.py                   ✔
 │   │   ├── tuples.py
 │   │   ├── sets.py
 │   │   ├── dictionaries.py
