@@ -42,7 +42,7 @@ python-journey/
 │   ├── 04-data-structures/
 │   │   ├── lists.py                   ✔
 │   │   ├── tuples.py                  ✔
-│   │   ├── sets.py
+│   │   ├── sets.py                    ✔
 │   │   ├── dictionaries.py
 │   │   ├── list_comprehension.py
 │   │   ├── stack.py
