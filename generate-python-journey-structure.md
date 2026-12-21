@@ -43,7 +43,7 @@ python-journey/
 │   │   ├── lists.py                   ✔
 │   │   ├── tuples.py                  ✔
 │   │   ├── sets.py                    ✔
-│   │   ├── dictionaries.py
+│   │   ├── dictionaries.py            ✔
 │   │   ├── list_comprehension.py
 │   │   ├── stack.py
 │   │   └── queue.py
