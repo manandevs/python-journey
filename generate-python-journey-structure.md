@@ -44,7 +44,7 @@ python-journey/
 │   │   ├── tuples.py                  ✔
 │   │   ├── sets.py                    ✔
 │   │   ├── dictionaries.py            ✔
-│   │   ├── list_comprehension.py
+│   │   ├── list_comprehension.py      ✔
 │   │   ├── stack.py
 │   │   └── queue.py
 │   │
