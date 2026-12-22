@@ -45,7 +45,7 @@ python-journey/
 │   │   ├── sets.py                    ✔
 │   │   ├── dictionaries.py            ✔
 │   │   ├── list_comprehension.py      ✔
-│   │   ├── stack.py
+│   │   ├── stack.py                   ✔
 │   │   └── queue.py
 │   │
 │   ├── 05-file-handling/
