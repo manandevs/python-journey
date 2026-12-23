@@ -50,8 +50,8 @@ python-journey/
 │   │
 │   ├── 05-file-handling/
 │   │   ├── read_file.py               ✔
-│   │   ├── write_file.py
-│   │   ├── append_file.py
+│   │   ├── write_file.py              ✔
+│   │   ├── append_file.py             ✔
 │   │   ├── csv_files.py
 │   │   ├── json_files.py
 │   │   └── file_paths.py
