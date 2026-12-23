@@ -1,0 +1,2 @@
+Hello from Python file handling!
+Line 2: Tuples, sets, and dicts.

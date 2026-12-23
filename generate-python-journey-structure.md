@@ -46,15 +46,15 @@ python-journey/
 │   │   ├── dictionaries.py            ✔
 │   │   ├── list_comprehension.py      ✔
 │   │   ├── stack.py                   ✔
-│   │   └── queue.py
+│   │   └── queue.py                   ✔
 │   │
 │   ├── 05-file-handling/
-│   │   ├── read_file.py
+│   │   ├── read_file.py               ✔
 │   │   ├── write_file.py
 │   │   ├── append_file.py
 │   │   ├── csv_files.py
 │   │   ├── json_files.py
-│   │   └── pathlib.py
+│   │   └── file_paths.py
 │   │
 │   ├── 06-exception-handling/
 │   │   ├── try_except.py
