@@ -52,8 +52,8 @@ python-journey/
 │   │   ├── read_file.py               ✔
 │   │   ├── write_file.py              ✔
 │   │   ├── append_file.py             ✔
-│   │   ├── csv_files.py
-│   │   ├── json_files.py
+│   │   ├── csv_files.py               ✔
+│   │   ├── json_files.py              ✔
 │   │   └── file_paths.py
 │   │
 │   ├── 06-exception-handling/

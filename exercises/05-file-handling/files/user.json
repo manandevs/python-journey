@@ -1,0 +1,13 @@
+{
+    "name": "Manan",
+    "role": "Full-Stack Developer",
+    "active": true,
+    "skills": [
+        "Python",
+        "TypeScript",
+        "Next.js"
+    ],
+    "contact": {
+        "location": "Islamabad"
+    }
+}
