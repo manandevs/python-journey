@@ -57,7 +57,7 @@ python-journey/
 │   │   └── file_paths.py              ✔
 │   │
 │   ├── 06-exception-handling/
-│   │   ├── try_except.py
+│   │   ├── try_except.py              ✔
 │   │   ├── custom_exceptions.py
 │   │   └── finally.py
 │   │
