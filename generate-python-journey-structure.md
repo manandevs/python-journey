@@ -58,8 +58,8 @@ python-journey/
 │   │
 │   ├── 06-exception-handling/
 │   │   ├── try_except.py              ✔
-│   │   ├── custom_exceptions.py
-│   │   └── finally.py
+│   │   ├── custom_exceptions.py       ✔
+│   │   └── finally.py                 ✔
 │   │
 │   ├── 07-oop/
 │   │   ├── classes.py
