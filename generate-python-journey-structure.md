@@ -62,7 +62,7 @@ python-journey/
 │   │   └── finally.py                 ✔
 │   │
 │   ├── 07-oop/
-│   │   ├── classes.py
+│   │   ├── classes.py                 ✔
 │   │   ├── objects.py
 │   │   ├── inheritance.py
 │   │   ├── polymorphism.py
