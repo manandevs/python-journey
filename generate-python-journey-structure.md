@@ -66,9 +66,9 @@ python-journey/
 │   │   ├── objects.py                 ✔
 │   │   ├── inheritance.py             ✔
 │   │   ├── polymorphism.py            ✔
-│   │   ├── encapsulation.py
-│   │   ├── abstraction.py
-│   │   ├── magic_methods.py
+│   │   ├── encapsulation.py           ✔
+│   │   ├── abstraction.py             ✔
+│   │   ├── magic_methods.py           ✔
 │   │   └── dataclasses.py
 │   │
 │   ├── 08-modules-packages/
