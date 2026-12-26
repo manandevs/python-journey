@@ -63,8 +63,8 @@ python-journey/
 │   │
 │   ├── 07-oop/
 │   │   ├── classes.py                 ✔
-│   │   ├── objects.py
-│   │   ├── inheritance.py
+│   │   ├── objects.py                 ✔
+│   │   ├── inheritance.py             ✔
 │   │   ├── polymorphism.py
 │   │   ├── encapsulation.py
 │   │   ├── abstraction.py

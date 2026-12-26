@@ -1,13 +1,20 @@
-# // Exercise: Animal Inheritance
+# Exercise: Animal Inheritance
 
-# CREATE a parent class named 'Animal'
+# Parent class
+class Animal:
+    def sound(self):
+        print("The animal makes a sound")
 
-# CREATE a method named 'sound'
 
-# CREATE a child class named 'Dog'
+# Child class that inherits from Animal
+class Dog(Animal):
+    def bark(self):
+        print("Woof! Woof!")
 
-# INHERIT from Animal
 
-# CREATE a Dog object
+# Create a Dog object
+dog = Dog()
 
-# CALL its methods
+# Call its methods
+dog.sound()  # inherited from Animal
+dog.bark()   # defined in Dog
