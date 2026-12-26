@@ -69,7 +69,7 @@ python-journey/
 │   │   ├── encapsulation.py           ✔
 │   │   ├── abstraction.py             ✔
 │   │   ├── magic_methods.py           ✔
-│   │   └── dataclasses.py
+│   │   └── dataclasses.py             ✔
 │   │
 │   ├── 08-modules-packages/
 │   │   ├── imports.py
