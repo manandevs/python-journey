@@ -1,11 +1,24 @@
-# // Exercise: Different Sounds
+# Exercise: Different Sounds
 
-# CREATE multiple classes
+# Multiple classes with the same method name
+class Dog:
+    def sound(self):
+        print("Dog says: Woof!")
 
-# CREATE the same method name in each class
 
-# MAKE each method behave differently
+class Cat:
+    def sound(self):
+        print("Cat says: Meow!")
 
-# LOOP through objects
 
-# CALL the same method on every object
+class Cow:
+    def sound(self):
+        print("Cow says: Moo!")
+
+
+# Loop through objects
+animals = [Dog(), Cat(), Cow()]
+
+# Call the same method on every object
+for animal in animals:
+    animal.sound()
