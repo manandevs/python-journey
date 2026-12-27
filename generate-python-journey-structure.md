@@ -72,7 +72,7 @@ python-journey/
 │   │   └── dataclasses.py             ✔
 │   │
 │   ├── 08-modules-packages/
-│   │   ├── imports.py
+│   │   ├── imports.py                 ✔
 │   │   ├── create_module.py
 │   │   ├── packages.py
 │   │   └── virtual_env.md
