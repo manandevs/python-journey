@@ -73,12 +73,12 @@ python-journey/
 │   │
 │   ├── 08-modules-packages/
 │   │   ├── imports.py                 ✔
-│   │   ├── create_module.py
-│   │   ├── packages.py
-│   │   └── virtual_env.md
+│   │   ├── create_module.py           ✔
+│   │   ├── packages.py                ✔
+│   │   └── virtual_env.md             ✔
 │   │
 │   ├── 09-standard-library/
-│   │   ├── os_module.py
+│   │   ├── os_module.py               ✔
 │   │   ├── sys_module.py
 │   │   ├── datetime_module.py
 │   │   ├── random_module.py
