@@ -86,8 +86,8 @@ python-journey/
 │   │   └── collections_module.py      ✔
 │   │
 │   ├── 10-advanced-python/
-│   │   ├── generators.py
-│   │   ├── iterators.py
+│   │   ├── generators.py              ✔
+│   │   ├── iterators.py               ✔
 │   │   ├── context_managers.py
 │   │   ├── threading.py
 │   │   ├── multiprocessing.py
