@@ -81,7 +81,7 @@ python-journey/
 │   │   ├── os_module.py               ✔
 │   │   ├── sys_module.py              ✔
 │   │   ├── datetime_module.py         ✔
-│   │   ├── random_module.py
+│   │   ├── random_module.py           ✔
 │   │   ├── math_module.py
 │   │   └── collections_module.py
 │   │
