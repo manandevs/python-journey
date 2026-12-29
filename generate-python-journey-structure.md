@@ -83,7 +83,7 @@ python-journey/
 │   │   ├── datetime_module.py         ✔
 │   │   ├── random_module.py           ✔
 │   │   ├── math_module.py             ✔
-│   │   └── collections_module.py
+│   │   └── collections_module.py      ✔
 │   │
 │   ├── 10-advanced-python/
 │   │   ├── generators.py
