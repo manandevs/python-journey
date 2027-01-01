@@ -1,13 +1,35 @@
-# // Exercise: Multiple Processes
+import multiprocessing
+import time
 
-# IMPORT multiprocessing
 
-# CREATE a function that performs a task
+# 1. Create a function that performs a task
+def worker_task(task_id: int, duration: float) -> None:
+    pid = multiprocessing.current_process().pid
+    print(f"[Task {task_id}] Started on PID {pid} (sleeping {duration}s)")
+    time.sleep(duration)
+    print(f"[Task {task_id}] Finished on PID {pid}")
 
-# CREATE multiple processes
 
-# START the processes
+if __name__ == "__main__":
+    # 2. Create multiple processes
+    tasks = [
+        (1, 1.5),
+        (2, 1.0),
+        (3, 2.0),
+        (4, 0.5),
+    ]
+    processes = [
+        multiprocessing.Process(target=worker_task, args=(task_id, duration))
+        for task_id, duration in tasks
+    ]
 
-# WAIT for them to finish
+    # 3. Start the processes
+    for process in processes:
+        process.start()
 
-# DISPLAY a completion message
+    # 4. Wait for them to finish
+    for process in processes:
+        process.join()
+
+    # 5. Display a completion message
+    print("All processes have finished.")

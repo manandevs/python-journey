@@ -89,7 +89,7 @@ python-journey/
 │   │   ├── generators.py              ✔
 │   │   ├── iterators.py               ✔
 │   │   ├── context_managers.py        ✔
-│   │   ├── threading.py
+│   │   ├── threading.py               ✔
 │   │   ├── multiprocessing.py
 │   │   ├── async.py
 │   │   └── typing.py
