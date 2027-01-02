@@ -90,7 +90,7 @@ python-journey/
 │   │   ├── iterators.py               ✔
 │   │   ├── context_managers.py        ✔
 │   │   ├── threading.py               ✔
-│   │   ├── multiprocessing.py
+│   │   ├── multiprocessing.py         ✔
 │   │   ├── async.py
 │   │   └── typing.py
 │   │
